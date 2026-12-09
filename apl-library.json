@@ -1,20 +1,20 @@
 {
-  "name": "reflex_components_recharts",
-  "package": "reflex-components-recharts",
-  "version": "1.0.0",
-  "title": "مكتبة reflex_components_recharts — مكتبة reflex_components_recharts للغة APL للغة APL",
-  "description": "مكتبة reflex_components_recharts للغة APL. كلمات عربية للغة APL تلف حزمة reflex_components_recharts.",
-  "entry": "reflex_components_recharts_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "reflex-components-recharts"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "reflex_components_recharts"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-reflex_components_recharts"
+ "name": "reflex_components_recharts",
+ "package": "reflex-components-recharts",
+ "version": "1.0.0",
+ "title": "مكتبة reflex_components_recharts للغة APL",
+ "description": "مكتبة reflex_components_recharts للغة APL. كلمات عربية للغة APL تلف حزمة reflex_components_recharts.",
+ "entry": "reflex_components_recharts_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "reflex-components-recharts"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "reflex_components_recharts"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-reflex_components_recharts"
 }
