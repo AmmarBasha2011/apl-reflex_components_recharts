@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة reflex_components_recharts للغة APL
 
 مكتبة reflex_components_recharts للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `reflex_components_recharts`.
